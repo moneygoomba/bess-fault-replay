@@ -1,0 +1,12 @@
+{
+  "clock_offsets_seconds": {
+    "switch": 4,
+    "pcs": -2
+  },
+  "downstream_assets": {
+    "SW-A": [
+      "PCS-01",
+      "PCS-02"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "utc": "2026-01-01T00:00:10+00:00",
+      "asset": "SW-A",
+      "source": "switch",
+      "signal": "LINK_DOWN"
+    },
+    {
+      "utc": "2026-01-01T00:00:13+00:00",
+      "asset": "PCS-01",
+      "source": "pcs",
+      "signal": "HEARTBEAT_LOST"
+    },
+    {
+      "utc": "2026-01-01T00:00:17+00:00",
+      "asset": "PCS-02",
+      "source": "pcs",
+      "signal": "COMMS_ALARM"
+    },
+    {
+      "utc": "2026-01-01T00:00:18+00:00",
+      "asset": "PCS-03",
+      "source": "pcs",
+      "signal": "COMMS_ALARM"
+    },
+    {
+      "utc": "2026-01-01T00:00:46+00:00",
+      "asset": "SW-A",
+      "source": "switch",
+      "signal": "LINK_UP"
+    }
+  ],
+  "incidents": [
+    {
+      "asset": "PCS-01",
+      "symptom": "HEARTBEAT_LOST",
+      "source": "pcs",
+      "at": "2026-01-01T00:00:13+00:00",
+      "candidate": "SW-A",
+      "candidate_at": "2026-01-01T00:00:10+00:00",
+      "candidate_source": "switch",
+      "status": "correlated, not proven"
+    },
+    {
+      "asset": "PCS-02",
+      "symptom": "COMMS_ALARM",
+      "source": "pcs",
+      "at": "2026-01-01T00:00:17+00:00",
+      "candidate": "SW-A",
+      "candidate_at": "2026-01-01T00:00:10+00:00",
+      "candidate_source": "switch",
+      "status": "correlated, not proven"
+    },
+    {
+      "asset": "PCS-03",
+      "symptom": "COMMS_ALARM",
+      "source": "pcs",
+      "at": "2026-01-01T00:00:18+00:00",
+      "candidate": null,
+      "candidate_at": null,
+      "candidate_source": null,
+      "status": "unexplained"
+    }
+  ]
+}
